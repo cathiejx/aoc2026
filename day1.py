@@ -1,6 +1,6 @@
 counts = {}
 
-with open("input.txt","r") as id_nums:
+with open("day1_input.txt","r") as id_nums:
     for number in id_nums:
         tempnum = int(number.strip())
         if tempnum in counts:
